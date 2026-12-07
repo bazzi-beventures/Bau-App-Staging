@@ -1,1 +1,0 @@
-export{ct as ReminderPanel}from"./AdminApp-BS_EJTo6.js";
