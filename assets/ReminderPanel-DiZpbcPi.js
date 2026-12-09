@@ -1,1 +1,0 @@
-export{ct as ReminderPanel}from"./AdminApp-CPK3gQmD.js";
