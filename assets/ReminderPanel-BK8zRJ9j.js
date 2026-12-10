@@ -1,0 +1,1 @@
+export{xt as ReminderPanel}from"./AdminApp-P_mffoi1.js";
