@@ -12,6 +12,9 @@
 #
 # Die eingebetteten Vorschauen (srcdoc, Blob-URL) betrifft frame-ancestors nicht:
 # es regelt, wer UNS einbetten darf, nicht was wir einbetten.
+#
+# Auf admin-staging am 12.12.2026 bestätigt: alle drei Header kommen an,
+# Railways Cache-Standard greift wie oben beschrieben (Spec §7.1 Punkt 1).
 /*
   Content-Security-Policy: frame-ancestors 'none'
   X-Frame-Options: DENY
