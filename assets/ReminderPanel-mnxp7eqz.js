@@ -1,0 +1,1 @@
+export{xt as ReminderPanel}from"./AdminApp-ng4c1q9t.js";
