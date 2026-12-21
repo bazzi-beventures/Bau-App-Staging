@@ -1,0 +1,1 @@
+export{xt as ReminderPanel}from"./AdminApp-je66v34m.js";
