@@ -1,0 +1,1 @@
+export{xt as ReminderPanel}from"./AdminApp-kldg7pro.js";
