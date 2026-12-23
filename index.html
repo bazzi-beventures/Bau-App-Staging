@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <!-- CSP wird im Production-Build via Vite-Plugin injiziert (siehe vite.config.ts).
          In Dev bleibt sie weg, weil Vite-HMR Inline-Scripts braucht. -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ZMnUqsdmKpWWbnL65VuW9zkfK1VDQeLaJovJV+hyfvQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https:; base-uri 'self'; form-action 'self'; object-src 'none'" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ZMnUqsdmKpWWbnL65VuW9zkfK1VDQeLaJovJV+hyfvQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api-staging.werkora.ch https://*.supabase.co https://*.geo.admin.ch; font-src 'self' data:; connect-src 'self' https://api-staging.werkora.ch https://*.geo.admin.ch; frame-src 'self' blob:; base-uri 'self'; form-action 'self'; object-src 'none'" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <!-- Farbe der Titel-/Statusleiste, die der Browser um die installierte PWA
          zeichnet. Werkora-Schwarz ist nur der Startwert für die Zeit vor dem
@@ -21,9 +21,9 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
     <title>Werkora</title>
-    <meta name="app-build-id" content="dda9ac98a62ed07c" />
+    <meta name="app-build-id" content="f8f0378235c7c6d0" />
     <script>(function(){try{var m=document.querySelector('meta[name="app-build-id"]');var c=m&&m.getAttribute('content');if(!c||c.indexOf('_'+'_')===0)return;var K='app_build_id';var l=localStorage.getItem(K);if(l===c)return;localStorage.setItem(K,c);if(l!==null&&'caches'in window){caches.keys().then(function(n){n.forEach(function(x){if(x.indexOf('workbox-precache')!==0)caches.delete(x);});});}}catch(e){}})();(function(){try{history.pushState(null,'',location.href);var a=1;window.addEventListener('popstate',function(){if(a)history.pushState(null,'',location.href);});window.werkoraBackGuard=function(v){a=v?1:0;};}catch(e){}})();</script>
-    <script type="module" crossorigin src="/assets/index-jeelxxpd.js"></script>
+    <script type="module" crossorigin src="/assets/index-guktry4c.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-grhu14m8.css">
   </head>
   <body>
