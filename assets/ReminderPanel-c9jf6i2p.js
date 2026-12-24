@@ -1,0 +1,1 @@
+export{xt as ReminderPanel}from"./AdminApp-fax0y15y.js";
