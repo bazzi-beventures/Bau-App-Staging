@@ -1,0 +1,1 @@
+export{xt as ReminderPanel}from"./AdminApp-pdw69or2.js";
